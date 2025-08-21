@@ -1,7 +1,6 @@
 services:
   postgres-cliente:
     image: postgres:17.6
-    platform: linux/arm64/v8
     container_name: postgres-cliente
     environment:
       POSTGRES_DB: cliente_persona_db
@@ -20,7 +19,6 @@ services:
 
   postgres-cuenta:
     image: postgres:17.6
-    platform: linux/arm64/v8
     container_name: postgres-cuenta
     environment:
       POSTGRES_DB: cuenta_movimientos_db
