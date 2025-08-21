@@ -1,0 +1,25 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: cuenta-movimientos-service
+
+  datasource:
+    url: jdbc:postgresql://localhost:5433/cuenta_movimientos_db
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+
+microservices:
+  cliente:
+    url: http://localhost:8081
